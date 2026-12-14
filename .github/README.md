@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../docs/assets/readme-hero.jpg" alt="SOUL.md - build a personality for your agent. Let Claude Code / OpenClaw ingest your data and build your AI soul: plain markdown, any agent, no fine-tune." width="100%" />
+  <img src="../docs/assets/readme-hero.jpg" alt="SOUL.md - build a personality for your agent. Shown as the SOUL.md mark, a dashed page with a black flame, inside a white ring over a dusk sky and a sea of clouds." width="100%" />
 </p>
 
 <p align="center">
