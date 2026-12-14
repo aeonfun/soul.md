@@ -92,7 +92,7 @@ Why this pairing works:
 - **Soul files handle the who** - voice, worldview, opinions, style
 - Together you get a background agent that doesn't just work for you - it *sounds* like you
 
-Setup takes 2 minutes. See Aeon's [Soul section](https://github.com/aeonfun/aeon#soul-optional) for details.
+Setup takes 2 minutes. See the Diel Cloud [Soul section](https://github.com/aeonfun/diel-cloud/blob/main/docs/CONFIGURATION.md#soul) for details.
 
 ---
 
