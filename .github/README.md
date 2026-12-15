@@ -2,17 +2,18 @@
   <img src="../docs/assets/readme-hero.jpg" alt="SOUL.md - build a personality for your agent. Shown as the SOUL.md mark, a dashed page with a black flame, inside a white ring over a dusk sky and a sea of clouds." width="100%" />
 </p>
 
+<h1 align="center">SOUL.md</h1>
+
 <p align="center">
   <strong>Star us&nbsp;❤️&nbsp;→</strong>&nbsp;&nbsp;
   <a href="https://github.com/aeonfun/soul.md/stargazers"><img src="../docs/assets/btn-star.svg" alt="Star SOUL.md on GitHub" height="34" align="absmiddle"></a>&nbsp;&nbsp;
-  <a href="https://www.aeon.fun"><img src="../docs/assets/btn-aeon.svg" alt="Built for Aeon" height="34" align="absmiddle"></a>&nbsp;&nbsp;
+  <a href="https://www.aeon.fun/products#soul-md"><img src="../docs/assets/btn-site.svg" alt="SOUL.md on aeon.fun" height="34" align="absmiddle"></a>&nbsp;&nbsp;
   <a href="https://x.com/aeonframework"><img src="../docs/assets/btn-x.svg" alt="@aeonframework on X" height="34" align="absmiddle"></a>
 </p>
 
 <p align="center">
   <strong>The best way to build a personality for your agent.</strong><br>
-  Let Claude Code / OpenClaw ingest your data & build your AI soul.<br>
-  Best used with <a href="https://www.aeon.fun">Aeon</a> - Multiply yourself ⭐
+  Let Claude Code / OpenClaw ingest your data & build your AI soul.
 </p>
 
 <div align="center">
