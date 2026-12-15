@@ -444,29 +444,6 @@ Steal this post ➜ CC BY 4.0 · Code MIT
   }
   addLazyLoading();
 
-  /** Keyboard navigation for posts */
-  function setupKeyboardNavigation() {
-    const navContainer = document.querySelector('[data-prev-url]');
-    if (!navContainer) return;
-    
-    const prevUrl = navContainer.getAttribute('data-prev-url');
-    const nextUrl = navContainer.getAttribute('data-next-url');
-    
-    document.addEventListener('keydown', (e) => {
-      // Ignore if user is typing in an input, textarea, or contenteditable
-      if (e.target.matches('input, textarea, [contenteditable="true"]')) return;
-      
-      // J key for next post
-      if (e.key === 'j' && nextUrl) {
-        window.location.href = nextUrl;
-      }
-      // K key for previous post
-      else if (e.key === 'k' && prevUrl) {
-        window.location.href = prevUrl;
-      }
-    });
-  }
-  setupKeyboardNavigation();
 
   /** Process YouTube and Twitter embeds */
   function processEmbeds() {
