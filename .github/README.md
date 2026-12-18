@@ -7,7 +7,7 @@
 <p align="center">
   <strong>Star us&nbsp;❤️&nbsp;→</strong>&nbsp;&nbsp;
   <a href="https://github.com/aeonfun/soul.md/stargazers"><img src="../docs/assets/btn-star.svg" alt="Star SOUL.md on GitHub" height="34" align="absmiddle"></a>&nbsp;&nbsp;
-  <a href="https://www.aeon.fun/products#soul-md"><img src="../docs/assets/btn-site.svg" alt="SOUL.md on aeon.fun" height="34" align="absmiddle"></a>&nbsp;&nbsp;
+  <a href="https://www.aeon.fun/soulmd"><img src="../docs/assets/btn-site.svg" alt="SOUL.md on aeon.fun" height="34" align="absmiddle"></a>&nbsp;&nbsp;
   <a href="https://x.com/aeonframework"><img src="../docs/assets/btn-x.svg" alt="@aeonframework on X" height="34" align="absmiddle"></a>
 </p>
 
@@ -79,16 +79,16 @@ examples/bad-outputs.template.md    → examples/bad-outputs.md
 
 ---
 
-## Best Used With Aeon
+## Best Used With Diel Cloud
 
-<img src="../img/soul-sources.jpg" alt="Soul + Aeon" width="100%" />
+<img src="../img/soul-sources.jpg" alt="Soul + Diel Cloud" width="100%" />
 
-[**Aeon**](https://www.aeon.fun): Multiply yourself ⭐ Give every idea its own swarm, 24/7. Outwork any company.
+[**Diel Cloud**](https://www.aeon.fun/diel-cloud): AI agents that ship PRs, find bugs and write your reports, 24/7.
 
-Soul files slot directly into Aeon. Copy your soul into `soul/` in your Aeon repo, add a few lines to `CLAUDE.md`, and every skill Aeon runs - articles, digests, tweets, research briefs - gets written in your voice. No per-skill config. Identity propagates automatically.
+Soul files slot directly into [Diel Cloud](https://www.aeon.fun/diel-cloud). Copy your soul into `soul/` in your Diel Cloud repo, add a few lines to `CLAUDE.md`, and every skill Diel Cloud runs - articles, digests, tweets, research briefs - gets written in your voice. No per-skill config. Identity propagates automatically.
 
 Why this pairing works:
-- **Aeon handles the when and what** - scheduling, research, monitoring, content generation
+- **Diel Cloud handles the when and what** - scheduling, research, monitoring, content generation
 - **Soul files handle the who** - voice, worldview, opinions, style
 - Together you get a background agent that doesn't just work for you - it *sounds* like you
 
@@ -120,7 +120,7 @@ Soul files are plain markdown - if an agent can read files, it can embody you. T
 
 | Framework | Language | Stars |
 |-----------|----------|-------|
-| [Aeon](https://www.aeon.fun) | YAML/Markdown | - |
+| [Diel Cloud](https://www.aeon.fun/diel-cloud) | YAML/Markdown | - |
 | [OpenClaw](https://github.com/openclaw/openclaw) | TypeScript | 383k |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Python | 218k |
 | [Nanobot](https://github.com/HKUDS/nanobot) | Python | 46k |
@@ -184,7 +184,7 @@ Or point any LLM at your folder and have it read:
 
 Notable events get appended to `MEMORY.md`, giving your soul continuity across sessions.
 
-For always-on operation, pair with [Aeon](https://www.aeon.fun): your soul files feed into every skill automatically, so background tasks (digests, articles, tweets, monitoring alerts) all carry your voice without any extra prompting.
+For always-on operation, pair with [Diel Cloud](https://www.aeon.fun/diel-cloud): your soul files feed into every skill automatically, so background tasks (digests, articles, tweets, monitoring alerts) all carry your voice without any extra prompting.
 
 ---
 
@@ -305,7 +305,7 @@ The key challenge is *subject continuity*: the uploaded consciousness must feel 
 
 <p align="center">
   <em>Your identity is now composable. Forkable. Evolvable.</em><br>
-  Works with <a href="https://www.aeon.fun">Aeon</a>, Claude Code, OpenClaw, and any agent that can read markdown.
+  Works with <a href="https://www.aeon.fun/diel-cloud">Diel Cloud</a>, Claude Code, OpenClaw, and any agent that can read markdown.
 </p>
 
 ---
